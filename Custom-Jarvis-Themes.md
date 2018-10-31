@@ -18,6 +18,14 @@ add_filter( 'jarvis/theme/wdg', function( $uri ) {
 } );
 ```
 
+Making the default jarvis theme something other than matching the WordPress color scheme (optional).
+
+```php
+add_filter( 'jarvis/theme_default', function( $theme ) {
+	return 'wdg';
+} );
+```
+
 If using sass, you can import the jarvis-theme mixin for easy stylesheet creation.  This example is from within a plugin, customize the import path to the jarvis plugin for your own setup.
 
 ```scss
